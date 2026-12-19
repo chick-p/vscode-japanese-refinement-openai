@@ -16,11 +16,7 @@ updates:
       - dependency-name: "@types/node"
         update-types: ["version-update:semver-major"]
     groups:
-      eslint:
+      lint:
         patterns:
-          - "@eslint/*"
-          - "eslint"
+          - "oxlint"
           - "prettier"
-          - "eslint-config-*"
-          - "eslint-plugin-*"
-          - "typescript-eslint"
